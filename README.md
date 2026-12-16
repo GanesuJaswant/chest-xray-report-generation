@@ -1,1 +1,0 @@
-# chest-xray-report-generation
