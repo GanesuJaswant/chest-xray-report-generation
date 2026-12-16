@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+pandas
+numpy
+matplotlib
+seaborn
+pillow
+scikit-learn
+nltk
+tqdm
+jupyter
+ipykernel
